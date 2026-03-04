@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Psycho
+  m_EditorClassIdentifier: 
+  chessName: "\u53D8\u6001\u4EBA"
+  description: 
+  icon: {fileID: 21300000, guid: f4f1a6580367e2848a0f9eb20bfd481a, type: 3}
+  prefab: {fileID: 7335760998143173694, guid: a78cdd60c8f7c5a44ac65db50df6b8fa, type: 3}
+  cost: 4
+  maxHealth: 900
+  physicalAttack: 70
+  magicPower: 70
+  physicalArmor: 25
+  magicResist: 25
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 6
+  maxMana: 60
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 5
+  type1: {fileID: 11400000, guid: e823545bc204ba940969554cf4b4ecac, type: 2}
+  type2: {fileID: 11400000, guid: 141dcc0cd4091544887e2d5822f840b3, type: 2}
+  type3: {fileID: 0}

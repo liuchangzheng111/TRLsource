@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 081658f7365f97d408c78d70cf0d0420, type: 3}
+  m_Name: Poison3
+  m_EditorClassIdentifier: 
+  displayName: "\u4E2D\u6BD23"
+  icon: {fileID: 21300000, guid: 19bd2c04e78e801439941adbff5346cf, type: 3}
+  description: "\u6BCF\u79D2\u6D41\u593110%\u751F\u547D\u503C"
+  baseDuration: 5
+  canStack: 0
+  maxStackCount: 1
+  refreshOnStack: 1
+  debuffType: 3
+  debuffLevel: 3
+  effects:
+  - effectType: 6
+    value: 0.1
+    isPercentage: 1
+    interval: 0
+    triggerCondition: 0
+  effectPrefab: {fileID: 0}
+  debuffColor: {r: 0.32941177, g: 0.50980395, b: 0.20784315, a: 1}

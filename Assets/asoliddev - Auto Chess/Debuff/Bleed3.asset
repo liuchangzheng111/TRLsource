@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17f27a9ea98bef4290afcfa417a02ca, type: 3}
+  m_Name: Bleed3
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: a3e238ab72b88274eaf7ebdfe3d81a09, type: 3}
+  uiname: "\u6D41\u88403"
+  EffectDescription: "\u65E0\u6CD5\u901A\u8FC7\u4EFB\u4F55\u65B9\u5F0F\u56DE\u590D\u751F\u547D\uFF08\u4E0D\u5305\u62EC\u590D\u6D3B\u7B49\u7279\u6B8A\u673A\u5236\uFF09"
+  Duration: 4
+  RemainingTime: 4

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Putrid Scent
+  m_EditorClassIdentifier: 
+  id: 1
+  uiname: "\u8150\u9999\u56CA"
+  description: "\u654C\u4EBA\u66F4\u4E0D\u5BB9\u6613\u4EE5\u4F60\u4E3A\u76EE\u6807\uFF0C+10%\u66B4\u51FB\u7387\uFF0C+10\u53CC\u653B"
+  icon: {fileID: 21300000, guid: 1a39e306711644342b13d0d0d5c28ae5, type: 3}

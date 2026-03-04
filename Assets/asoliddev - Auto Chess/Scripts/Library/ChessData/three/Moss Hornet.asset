@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Moss Hornet
+  m_EditorClassIdentifier: 
+  chessName: "\u82D4\u85D3\u9EC4\u8702"
+  description: 
+  icon: {fileID: 21300000, guid: 05d965f52f780a348ad892d3b4175e84, type: 3}
+  prefab: {fileID: 5904177654570877743, guid: 6e58a6cc73ece624884439a578f6268e, type: 3}
+  cost: 3
+  maxHealth: 750
+  physicalAttack: 70
+  magicPower: 70
+  physicalArmor: 10
+  magicResist: 10
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 11
+  maxMana: 60
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 4
+  type1: {fileID: 11400000, guid: cef901d59464e434fbaec66725db2dc4, type: 2}
+  type2: {fileID: 11400000, guid: 9eee66fe42315b84dbd2c28bbba23a47, type: 2}
+  type3: {fileID: 0}

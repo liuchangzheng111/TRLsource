@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: warrior
+  m_EditorClassIdentifier: 
+  displayName: "\u6218\u58EB"
+  icon: {fileID: 21300000, guid: df14643074ba65e46930bc78192bf09d, type: 3}
+  description: "\u4E3A\u6240\u6709\u6218\u58EB\u7C7B\u63D0\u4F9B\u751F\u547D\u503C\u52A0\u6210\u548C\u5F00\u5C40\u62A4\u76FE\u52A0\u6210\uFF0C
+    \u62A4\u76FE\u6301\u7EED12\u79D2"
+  chainLevelDescription:
+  - "2\uFF1A50\u751F\u547D\u503C\uFF0C100\u62A4\u76FE"
+  - "4\uFF1A100\u751F\u547D\u503C\uFF0C200\u62A4\u76FE"
+  - "6\uFF1A150\u751F\u547D\u503C\uFF0C500\u62A4\u76FE"
+  - "8\uFF1A250\u751F\u547D\u503C\uFF0C1000\u62A4\u76FE"
+  chain:
+    chainLevelMax: 4
+    chainEnable: 02000000040000000600000008000000
+    chainColorMax: 3
+    chainColorChange: 020000000400000006000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

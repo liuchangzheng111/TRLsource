@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdceee85805aa61419f462c67a899d16, type: 3}
+  m_Name: CelestialShell
+  m_EditorClassIdentifier: 
+  equipmentName: "\u5929\u754C\u8D1D\u58F3"
+  description: "\u751F\u547D\u503C\u63D0\u9AD8200\uFF0C+20\u53CC\u653B\uFF0C+10\u521D\u59CB\u84DD\u91CF\uFF0C+15\u53CC\u6297\uFF0C+5%\u51CF\u4F24\uFF0C+15%\u66B4\u51FB\u7387\uFF0C+25%\u66B4\u51FB\u4F24\u5BB3\u3001+20%\u5438\u8840"
+  icon: {fileID: 21300000, guid: f05925326db6b64409ebf833e75f3b78, type: 3}
+  quality: 3
+  isUnique: 0
+  takesSlot: 1
+  healthBonus: 200
+  physicalAttackBonus: 20
+  magicPowerBonus: 20
+  physicalArmorBonus: 15
+  magicResistBonus: 15
+  reductionBonus: 0.05
+  attackSpeedBonus: 0
+  moveSpeedBonus: 0
+  attackRangeBonus: 0
+  criticalChanceBonus: 0.15
+  criticalMultiplierBonus: 0.25
+  amplificationMultiplierBonus: 0
+  maxManaBonus: 0
+  startingManaBonus: 0
+  effectScriptName: CelestialShell
+  allowSkillCritical: 0
+  bloodSuckingMultiplierBonus: 0.2

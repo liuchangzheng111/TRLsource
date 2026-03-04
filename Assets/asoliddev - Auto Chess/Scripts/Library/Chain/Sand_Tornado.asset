@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: Sand_Tornado
+  m_EditorClassIdentifier: 
+  displayName: "\u6C99\u5C18\u66B4"
+  icon: {fileID: 21300000, guid: 2c4d3f7ed438d3a44953972aaee11566, type: 3}
+  description: "\u6C99\u5C18\u7CBE\u4E13\u5C5E\u7F81\u7ECA"
+  chainLevelDescription:
+  - "\u91CA\u653E\u6C99\u9F99\u5377\u53C2\u4E0E\u51FB\u6740\u65F6\uFF0C\u6709\u6982\u7387\u522E\u51FA\u5B9D\u85CF"
+  chain:
+    chainLevelMax: 1
+    chainEnable: 01000000
+    chainColorMax: 0
+    chainColorChange: 
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 1

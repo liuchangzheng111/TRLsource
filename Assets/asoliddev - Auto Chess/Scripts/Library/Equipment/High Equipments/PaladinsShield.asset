@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdceee85805aa61419f462c67a899d16, type: 3}
+  m_Name: PaladinsShield
+  m_EditorClassIdentifier: 
+  equipmentName: "\u5723\u9A91\u58EB\u62A4\u76FE"
+  description: "\u4E3A\u90BB\u683C\u53CB\u519B\u63D0\u4F9B8%\u51CF\u4F24\uFF0C\u81EA\u5DF1\u63D0\u4F9B12%\u51CF\u4F24\uFF0C+30\u62A4\u7532"
+  icon: {fileID: 21300000, guid: 2922a3a6623b8004786f6685807b4b72, type: 3}
+  quality: 2
+  isUnique: 0
+  takesSlot: 1
+  healthBonus: 0
+  physicalAttackBonus: 0
+  magicPowerBonus: 0
+  physicalArmorBonus: 30
+  magicResistBonus: 0
+  reductionBonus: 0.12
+  attackSpeedBonus: 0
+  moveSpeedBonus: 0
+  attackRangeBonus: 0
+  criticalChanceBonus: 0
+  criticalMultiplierBonus: 0
+  amplificationMultiplierBonus: 0
+  maxManaBonus: 0
+  startingManaBonus: 0
+  effectScriptName: PaladinsShield
+  allowSkillCritical: 0
+  bloodSuckingMultiplierBonus: 0

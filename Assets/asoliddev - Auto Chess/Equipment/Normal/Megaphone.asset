@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Megaphone
+  m_EditorClassIdentifier: 
+  id: 1
+  uiname: "\u6269\u97F3\u5668"
+  description: "\u514D\u75AB\u7729\u6655\uFF0C+10\u53CC\u653B"
+  icon: {fileID: 21300000, guid: 97eddf6ed42fd9347bc2d6953a9f825a, type: 3}

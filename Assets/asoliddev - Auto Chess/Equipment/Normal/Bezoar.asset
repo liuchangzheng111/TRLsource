@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Bezoar
+  m_EditorClassIdentifier: 
+  id: 1
+  uiname: "\u725B\u9EC4"
+  description: "\u514D\u75AB\u4E2D\u6BD2\uFF0C+200\u751F\u547D\u503C"
+  icon: {fileID: 21300000, guid: 5ee709f0a60884245809aca946efd9c3, type: 3}

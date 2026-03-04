@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Paladin
+  m_EditorClassIdentifier: 
+  chessName: "\u5723\u9A91\u58EB"
+  description: 
+  icon: {fileID: 21300000, guid: df6d5aac91712074aa3784214f8ff941, type: 3}
+  prefab: {fileID: 7344935845212841428, guid: 7b25e4e7c4d8d664b87ea65dab7ffa7e, type: 3}
+  cost: 5
+  maxHealth: 1100
+  physicalAttack: 70
+  magicPower: 70
+  physicalArmor: 40
+  magicResist: 40
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 100
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 2
+  type1: {fileID: 11400000, guid: 8ec8d8f419b8abe41bbcef7411eff279, type: 2}
+  type2: {fileID: 11400000, guid: 50ad876c5822c1b40ab5ac85851c8e3c, type: 2}
+  type3: {fileID: 11400000, guid: 82b386c64689e4145b63f5ff1c084ca6, type: 2}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Obsidian Shield
+  m_EditorClassIdentifier: 
+  id: 2
+  uiname: "\u63D0\u4F9B\u6301\u7EED15\u79D2\u768450%\u751F\u547D\u503C\u62A4\u76FE\uFF0C+25\u9632\u5FA1"
+  description: "\u5728\u751F\u547D\u503C\u8DCC\u516550%\u65F6\uFF0C\u63D0\u4F9B50%\u751F\u547D\u503C\u62A4\u76FE\uFF0C+25\u9632\u5FA1"
+  icon: {fileID: 21300000, guid: f4997bb5e087ba84d9d9370ac866330d, type: 3}

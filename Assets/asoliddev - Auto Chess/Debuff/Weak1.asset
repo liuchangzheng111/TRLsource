@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17f27a9ea98bef4290afcfa417a02ca, type: 3}
+  m_Name: Weak1
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 452b6a15eee89664295df533d7568ca4, type: 3}
+  uiname: "\u865A\u5F311"
+  EffectDescription: "\u53CC\u653B\u964D\u4F4E10%\uFF0C\u51CF\u4F24\u964D\u4F4E20%"
+  Duration: 4

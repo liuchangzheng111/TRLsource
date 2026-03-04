@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: Frost_Moon
+  m_EditorClassIdentifier: 
+  displayName: "\u971C\u6708"
+  icon: {fileID: 21300000, guid: 1a4b5cf1342e7aa45bdf91ee93c65495, type: 3}
+  description: "\u51B0\u4E4B\u5973\u7687\u4E13\u5C5E\u7F81\u7ECA"
+  chainLevelDescription:
+  - "\u5F53\u751F\u547D\u503C\u964D\u81F340%\u65F6\uFF0C\u5438\u6536\u971C\u6708\u4E4B\u529B\uFF0C\u83B7\u53D620%\u751F\u547D\u503C\u7684\u62A4\u76FE\uFF0C\u5E76\u5BF9\u9644\u8FD12\u683C\u7684\u654C\u4EBA\u9020\u6210\u5BD2\u51B7debuff\uFF0C\u4E14\u63A5\u4E0B\u6765\u83B7\u5F97\u514D\u75ABdebuff\u6548\u679C\u76F4\u81F3\u6218\u6597\u7ED3\u675F"
+  chain:
+    chainLevelMax: 1
+    chainEnable: 01000000
+    chainColorMax: 0
+    chainColorChange: 
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 1

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17f27a9ea98bef4290afcfa417a02ca, type: 3}
+  m_Name: On Fire
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 88184a255418339499d6312ed755daaa, type: 3}
+  uiname: "\u706B\u7130"
+  EffectDescription: "\u6BCF\u79D2\u9020\u621050\u771F\u5B9E\u4F24\u5BB3\uFF0C\u751F\u547D\u56DE\u590D\u91CF\u51CF\u5C1110%\uFF0C"
+  Duration: 5

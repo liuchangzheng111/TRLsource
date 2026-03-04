@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Ice Queen
+  m_EditorClassIdentifier: 
+  chessName: "\u51B0\u96EA\u5973\u738B"
+  description: 
+  icon: {fileID: 21300000, guid: 1ecd395213b7e544f95782979f11c7e5, type: 3}
+  prefab: {fileID: 8630654999615776707, guid: 43c0dbeff2d1efe48995fbcc4bb88207, type: 3}
+  cost: 5
+  maxHealth: 1000
+  physicalAttack: 80
+  magicPower: 80
+  physicalArmor: 30
+  magicResist: 30
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 100
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 7
+  type1: {fileID: 11400000, guid: 2bf3327acd63e484b82355e3f07b97d8, type: 2}
+  type2: {fileID: 11400000, guid: bd2282cf13fd272439b309f54eb30745, type: 2}
+  type3: {fileID: 11400000, guid: 2a71ee80342e1954da5637eac1c457c6, type: 2}

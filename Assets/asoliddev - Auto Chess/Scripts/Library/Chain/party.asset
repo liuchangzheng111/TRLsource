@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: party
+  m_EditorClassIdentifier: 
+  displayName: "\u6D3E\u5BF9"
+  icon: {fileID: 21300000, guid: bc94b981046ebcc489ebdeb90d24710c, type: 3}
+  description: "\u521D\u59CB\u6D3E\u5BF9\u503C\u4E3A1\uFF0C\u5728\u8F93\u6389\u5BF9\u5C40\u540E\uFF0C\u79EF\u6512x\u70B9\u6D3E\u5BF9\u503C\uFF0C\u80DC\u5229\u540E\u6839\u636E\u79EF\u6512\u7684\u6D3E\u5BF9\u503C\u5F00\u6D3E\u5BF9\u83B7\u5F97\u5956\u52B1\uFF0C\u540C\u65F6\u6D3E\u5BF9\u503C\u8FD8\u539F\u4E3A1"
+  chainLevelDescription:
+  - "2\uFF1Ax=3"
+  - "4\uFF1Ax=5"
+  - "6\uFF1Ax=10\uFF0C\u5E76\u4E14\u6BCF\u56DE\u5408\u56DE\u590D2\u70B9\u73A9\u5BB6\u8840\u91CF"
+  - "9\uFF1A\u65E0\u8BBA\u8F93\u8D62\uFF0C\u6BCF\u573A\u90FD\u53EF\u4EE5\u5F00\u6D3E\u5BF9\u548C\u79EF\u651240\u70B9\u6D3E\u5BF9\u503C\u4E14\u4E0D\u6D88\u8017\u6D3E\u5BF9\u503C"
+  chain:
+    chainLevelMax: 4
+    chainEnable: 02000000040000000600000009000000
+    chainColorMax: 4
+    chainColorChange: 02000000040000000600000009000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

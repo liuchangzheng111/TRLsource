@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: speed
+  m_EditorClassIdentifier: 
+  displayName: "\u901F\u5EA6"
+  icon: {fileID: 21300000, guid: aa9cab21250f70444a204f97a703dc95, type: 3}
+  description: "\u6240\u6709\u68CB\u5B50\u653B\u901F\u548C\u79FB\u901F\u83B7\u5F97\u63D0\u9AD8\uFF0C
+    \u7F81\u7ECA\u68CB\u5B50\u83B7\u5F97\u53CC\u500D\u52A0\u6210"
+  chainLevelDescription:
+  - "2\uFF1A15%\u653B\u901F\uFF0C10%\u79FB\u901F"
+  - "4\uFF1A25%\u653B\u901F\uFF0C15%\u79FB\u901F"
+  - "6\uFF1A40%\u653B\u901F\uFF0C20%\u79FB\u901F"
+  chain:
+    chainLevelMax: 3
+    chainEnable: 020000000400000006000000
+    chainColorMax: 3
+    chainColorChange: 020000000400000006000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

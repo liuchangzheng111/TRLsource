@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Vitamins
+  m_EditorClassIdentifier: 
+  id: 1
+  uiname: "\u7EF4\u751F\u7D20"
+  description: "\u514D\u75AB\u865A\u5F31\uFF0C+100\u751F\u547D\u503C\uFF0C+10\u84DD\u91CF"
+  icon: {fileID: 21300000, guid: eef41fb6ab91bb742b8ae25c57f96ec4, type: 3}

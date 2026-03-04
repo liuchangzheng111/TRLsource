@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17f27a9ea98bef4290afcfa417a02ca, type: 3}
+  m_Name: Water Candle
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 55e627d129a10e6499dbf54a61c13994, type: 3}
+  uiname: "\u6C34\u70DB"
+  EffectDescription: "\u6240\u6709\u654C\u65B9\u68CB\u5B50\u5747\u4EE5\u4F60\u4E3A\u76EE\u6807"
+  Duration: 6

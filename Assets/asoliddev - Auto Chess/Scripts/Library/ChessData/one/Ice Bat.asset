@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Ice Bat
+  m_EditorClassIdentifier: 
+  chessName: "\u51B0\u96EA\u8759\u8760"
+  description: 
+  icon: {fileID: 21300000, guid: 2241faef6b34d644aa56eb1cb408045d, type: 3}
+  prefab: {fileID: 8630654999615776707, guid: 43c0dbeff2d1efe48995fbcc4bb88207, type: 3}
+  cost: 1
+  maxHealth: 700
+  physicalAttack: 50
+  magicPower: 50
+  physicalArmor: 15
+  magicResist: 15
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 60
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 7
+  type1: {fileID: 11400000, guid: bd2282cf13fd272439b309f54eb30745, type: 2}
+  type2: {fileID: 11400000, guid: e823545bc204ba940969554cf4b4ecac, type: 2}
+  type3: {fileID: 0}

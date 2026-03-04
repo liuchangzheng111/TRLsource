@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: Nature_Wrath
+  m_EditorClassIdentifier: 
+  displayName: "\u81EA\u7136\u4E4B\u6012"
+  icon: {fileID: 21300000, guid: 367f1fec1ba0f9648b2bbde051904af1, type: 3}
+  description: "\u8702\u738B\u4E13\u5C5E\u7F81\u7ECA"
+  chainLevelDescription:
+  - "\u5F53\u4E1B\u6797\u7F81\u7ECA\u5904\u4E8E\u6FC0\u6D3B\u72B6\u6001\u65F6\uFF0C\u7ED9\u4E88\u6240\u6709\u53CB\u519B400\u751F\u547D\u503C\u548C5%\u51CF\u4F24\uFF1B\u5426\u5219\u81EA\u5DF1\u83B7\u5F9720\u53CC\u5F3A\u548C40%\u7684\u653B\u51FB\u901F\u5EA6"
+  chain:
+    chainLevelMax: 1
+    chainEnable: 01000000
+    chainColorMax: 0
+    chainColorChange: 
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 1

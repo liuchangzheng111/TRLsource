@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: assassinate
+  m_EditorClassIdentifier: 
+  displayName: "\u6697\u6740"
+  icon: {fileID: 21300000, guid: d38591d4400142448ab3770d0ca33cff, type: 3}
+  description: "\u7F81\u7ECA\u6210\u5458\u672A\u88AB\u654C\u4EBA\u9009\u4E2D\u4E3A\u76EE\u6807\u65F6\uFF0C\u4F24\u5BB3\u63D0\u534740%\uFF1B\u83B7\u5F97\u66B4\u51FB\u7387\u4E0E\u66B4\u51FB\u4F24\u5BB3\u52A0\u6210"
+  chainLevelDescription:
+  - "2\uFF1A10%\u66B4\u51FB\u7387\u4E0E20%\u66B4\u51FB\u4F24\u5BB3"
+  - "4\uFF1A30%\u66B4\u51FB\u7387\u4E0E40%\u66B4\u51FB\u4F24\u5BB3"
+  - "6\uFF1A50%\u66B4\u51FB\u7387\u4E0E60%\u66B4\u51FB\u4F24\u5BB3"
+  chain:
+    chainLevelMax: 3
+    chainEnable: 020000000400000006000000
+    chainColorMax: 3
+    chainColorChange: 020000000400000006000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Wall of Flesh
+  m_EditorClassIdentifier: 
+  chessName: "\u8089\u5C71"
+  description: 
+  icon: {fileID: 21300000, guid: 0ecafa3a983923c4888fd7505f1b1442, type: 3}
+  prefab: {fileID: 7335760998143173694, guid: a78cdd60c8f7c5a44ac65db50df6b8fa, type: 3}
+  cost: 7
+  maxHealth: 1000
+  physicalAttack: 80
+  magicPower: 80
+  physicalArmor: 40
+  magicResist: 40
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 100
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 11
+  type1: {fileID: 11400000, guid: 88688c0d934a0984b99983b20b9fbb37, type: 2}
+  type2: {fileID: 0}
+  type3: {fileID: 0}

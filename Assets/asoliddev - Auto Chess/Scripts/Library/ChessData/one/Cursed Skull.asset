@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Cursed Skull
+  m_EditorClassIdentifier: 
+  chessName: "\u8BC5\u5492\u9AB7\u9AC5\u5934"
+  description: 
+  icon: {fileID: 21300000, guid: 57cd16383ac4dd2488eec0f260ce21cd, type: 3}
+  prefab: {fileID: 5364804981758500472, guid: 2f67e8080b1549c4faa35f4ca869301a, type: 3}
+  cost: 1
+  maxHealth: 550
+  physicalAttack: 50
+  magicPower: 65
+  physicalArmor: 0
+  magicResist: 0
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 11
+  maxMana: 100
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 8
+  type1: {fileID: 11400000, guid: 50ad876c5822c1b40ab5ac85851c8e3c, type: 2}
+  type2: {fileID: 11400000, guid: 8ec8d8f419b8abe41bbcef7411eff279, type: 2}
+  type3: {fileID: 0}

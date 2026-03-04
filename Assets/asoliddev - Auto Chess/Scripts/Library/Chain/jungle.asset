@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: jungle
+  m_EditorClassIdentifier: 
+  displayName: "\u4E1B\u6797"
+  icon: {fileID: 21300000, guid: 2a2ab81c03aa31b43a343ce872cc396b, type: 3}
+  description: "\u5C06\u81EA\u7136\u4E4B\u529B\u88C5\u5907\u5230\u7F81\u7ECA\u6210\u5458\u8EAB\u4E0A\uFF08\u4E0D\u5360\u88C5\u5907\u680F\uFF09\u83B7\u53D6\u5C5E\u6027\u63D0\u5347\uFF0C\u540C\u65F6\u7ED9\u4E0E\u90BB\u683C\u7684\u961F\u53CB\u4E00\u534A\u5C5E\u6027\u7684\u63D0\u5347\uFF08\u53EF\u53E0\u52A0\uFF09\uFF1B\u88C5\u5907\u81EA\u7136\u4E4B\u529B\u7684\u68CB\u5B50\u653E\u5230\u5907\u6218\u5E2D\u5373\u53EF\u62C6\u5378\u81EA\u7136\u4E4B\u529B"
+  chainLevelDescription:
+  - "3\uFF1A\u4E00\u4E2A\u81EA\u7136\u4E4B\u529B\uFF0C\u53CC\u5F3A\u589E\u52A010\uFF0C\u751F\u547D\u503C\u63D0\u9AD810%"
+  - "6\uFF1A\u4E24\u4E2A\u81EA\u7136\u4E4B\u529B\uFF0C\u53CC\u5F3A\u589E\u52A020\uFF0C\u751F\u547D\u503C\u63D0\u9AD815%"
+  - "8\uFF1A\u4E09\u4E2A\u81EA\u7136\u4E4B\u529B\uFF0C\u53CC\u5F3A\u589E\u52A030\uFF0C\u751F\u547D\u503C\u63D0\u9AD820%"
+  - "10\uFF1A\u5168\u5458\u81EA\u52A8\u62E5\u6709\u81EA\u7136\u4E4B\u529B\uFF0C\u53CC\u5F3A\u589E\u52A050\uFF0C\u751F\u547D\u503C\u63D0\u9AD840%"
+  chain:
+    chainLevelMax: 4
+    chainEnable: 0300000006000000080000000a000000
+    chainColorMax: 4
+    chainColorChange: 0300000006000000080000000a000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

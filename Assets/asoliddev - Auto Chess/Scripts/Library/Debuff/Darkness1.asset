@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 081658f7365f97d408c78d70cf0d0420, type: 3}
+  m_Name: Darkness1
+  m_EditorClassIdentifier: 
+  displayName: "\u9ED1\u66971"
+  icon: {fileID: 21300000, guid: 97cc0c6abbe2d044aa7b17045d36d52c, type: 3}
+  description: "\u653B\u51FB\u8DDD\u79BB\u7F29\u77ED2\u4E14\u653B\u901F\u603B\u4F53\u51CF\u616220%"
+  baseDuration: 8
+  canStack: 0
+  maxStackCount: 1
+  refreshOnStack: 1
+  debuffType: 4
+  debuffLevel: 1
+  effects:
+  - effectType: 3
+    value: 0.2
+    isPercentage: 1
+    interval: 0
+    triggerCondition: 1
+  - effectType: 4
+    value: 2
+    isPercentage: 0
+    interval: 0
+    triggerCondition: 1
+  effectPrefab: {fileID: 0}
+  debuffColor: {r: 0.2237196, g: 0.2237196, b: 0.2237196, a: 1}

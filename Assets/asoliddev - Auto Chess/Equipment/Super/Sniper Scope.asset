@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Sniper Scope
+  m_EditorClassIdentifier: 
+  id: 3
+  uiname: "\u72D9\u51FB\u955C"
+  description: "\u4F24\u5BB3\u63D0\u534730%\uFF0C+9\u653B\u51FB\u8DDD\u79BB\uFF0C\u6BCF\u8DDD\u79BB\u76EE\u68073\u5C31\u989D\u5916\u63D0\u9AD84%\u4F24\u5BB3\uFF0C\u6280\u80FD\u53EF\u4EE5\u66B4\u51FB"
+  icon: {fileID: 21300000, guid: 877c38bfe42de80439533b145c8a38c2, type: 3}

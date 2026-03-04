@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: moon
+  m_EditorClassIdentifier: 
+  displayName: "\u6708\u4EAE\u5165\u4FB5"
+  icon: {fileID: 21300000, guid: 3f5c4b1853d49cd4284b2f4d73bb0915, type: 3}
+  description: "\u6708\u4EAE\u8D50\u4E88\u529B\u91CF\uFF0C\u5168\u4F53\u68CB\u5B50\u83B7\u5F97\u52A0\u6210\uFF1B\u6BCF\u79CD\u6708\u4EAE\u68CB\u5B50\u63D0\u4F9B\u72EC\u7279\u52A0\u6210\uFF08\u4E0D\u9700\u8981\u7F81\u7ECA\u6FC0\u6D3B\uFF09"
+  chainLevelDescription:
+  - "\u65E5\u8000\uFF1A\u968F\u673A\u5728\u654C\u65B9\u68CB\u5B50\u843D\u4E0B\u5927\u706B\u7403\uFF0C\u9020\u6210250\u4F24\u5BB3\uFF0C2\u79D2\u4E00\u6B21"
+  - "\u661F\u4E91\uFF1A\u5DF1\u65B9\u68CB\u5B50\u6BCF\u9020\u6210500\u4F24\u5BB3\u65F6\uFF0C\u83B7\u5F973\u79CD\u968F\u673A\u589E\u76CA\u4E2D\u7684\u4E00\u79CD\uFF0C\u6BCF\u4E00\u79CD\u589E\u76CA\u53EF\u53E0\u52A03\u6B21\uFF0C\u6301\u7EED6\u79D2
+    \uFF081\uFF09\u5438\u884010%\uFF082\uFF09\u4F24\u5BB3\u63D0\u53475%\uFF083\uFF09\u989D\u5916\u56DE\u84DD2 "
+  - "\u661F\u65CB\uFF1A\u6240\u6709\u68CB\u5B50\u53EF\u4EE5\u53E0\u52A0\u653B\u901F\uFF0C\u6BCF\u6B21\u653B\u51FB\uFF08\u4E0D\u5305\u62EC\u6280\u80FD\uFF09\u53E0\u52A05%\u653B\u901F"
+  - "\u661F\u8FB0\uFF1A\u6BCF5\u79D2\u968F\u673A\u590D\u6D3B\u4E00\u4E2A\u5DF2\u6B7B\u4EA1\u7684\u68CB\u5B50\uFF0C\u5C5E\u6027\u4E3A\u767D\u677F\u5C5E\u6027\u4E14\u88C5\u5907\u65E0\u6548\uFF0C\u82E5\u65E0\u6B7B\u4EA1\u68CB\u5B50\u5219\u83B7\u5F972\u91D1"
+  chain:
+    chainLevelMax: 1
+    chainEnable: 04000000
+    chainColorMax: 1
+    chainColorChange: 04000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

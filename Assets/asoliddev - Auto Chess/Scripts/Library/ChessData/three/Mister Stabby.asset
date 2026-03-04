@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Mister Stabby
+  m_EditorClassIdentifier: 
+  chessName: "\u6233\u523A\u5148\u751F"
+  description: 
+  icon: {fileID: 21300000, guid: d31b5a3efa58d8a4f830728f0eef3d43, type: 3}
+  prefab: {fileID: 7344935845212841428, guid: 7b25e4e7c4d8d664b87ea65dab7ffa7e, type: 3}
+  cost: 3
+  maxHealth: 850
+  physicalAttack: 65
+  magicPower: 65
+  physicalArmor: 20
+  magicResist: 20
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 80
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 2
+  type1: {fileID: 11400000, guid: b94070063404b7b4caee2919dfc3ec7a, type: 2}
+  type2: {fileID: 11400000, guid: 808000cd6c7454145a1e547f01c7d1f9, type: 2}
+  type3: {fileID: 0}

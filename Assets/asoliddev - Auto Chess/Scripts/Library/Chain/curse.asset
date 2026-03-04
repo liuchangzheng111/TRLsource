@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: curse
+  m_EditorClassIdentifier: 
+  displayName: "\u90AA\u5492"
+  icon: {fileID: 21300000, guid: 77bc501f322ba4b4481bc8bcbcb9a97f, type: 3}
+  description: "\u62E5\u6709\u4E00\u4E2A\u542B6\u4E2A\u4E0D\u540C\u79CD\u7C7Bdebuff\u7684\u8BC5\u5492\u5E93\uFF0C\u6BCF\u5C40\u8BC5\u5492\u5E93\u4E2D\u7684debuff\u4E0D\u540C\uFF0C
+    \u6BCF5\u79D2\u5BF9\u8840\u91CF\u6700\u591A\u7684x\u540D\u654C\u4EBA\u9020\u6210\u968F\u673Ay\u4E2Adebuff\u8BC5\u5492"
+  chainLevelDescription:
+  - "2\uFF1Ax=1\uFF0Cy=1\uFF0Cdebuff 1\u7EA7"
+  - "4\uFF1Ax=2\uFF0Cy=1\uFF0Cdebuff 1\u7EA7"
+  - "6\uFF1Ax=2\uFF0Cy=2\uFF0Cdebuff 2\u7EA7"
+  - "8\uFF1Ax=2\uFF0Cy=2\uFF0Cdebuff 3\u7EA7"
+  chain:
+    chainLevelMax: 4
+    chainEnable: 02000000040000000600000008000000
+    chainColorMax: 3
+    chainColorChange: 020000000400000006000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

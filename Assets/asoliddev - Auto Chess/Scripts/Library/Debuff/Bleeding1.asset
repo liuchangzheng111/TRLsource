@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 081658f7365f97d408c78d70cf0d0420, type: 3}
+  m_Name: Bleeding1
+  m_EditorClassIdentifier: 
+  displayName: "\u6D41\u88401"
+  icon: {fileID: 21300000, guid: 95ab03f509499044c8c2f8f46b07afdf, type: 3}
+  description: "\u6CBB\u7597\u6548\u679C\u51CF\u5C1120%"
+  baseDuration: 5
+  canStack: 0
+  maxStackCount: 1
+  refreshOnStack: 1
+  debuffType: 1
+  debuffLevel: 1
+  effects:
+  - effectType: 12
+    value: 0.2
+    isPercentage: 1
+    interval: 0
+    triggerCondition: 0
+  effectPrefab: {fileID: 0}
+  debuffColor: {r: 1, g: 0, b: 0, a: 1}

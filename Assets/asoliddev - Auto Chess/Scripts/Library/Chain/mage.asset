@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: mage
+  m_EditorClassIdentifier: 
+  displayName: "\u6CD5\u5E08"
+  icon: {fileID: 21300000, guid: db0a67d4cad605b46b1ee1269e52a3df, type: 3}
+  description: "\u4E3A\u6240\u6709\u9B54\u6CD5\u7C7B\u68CB\u5B50\u63D0\u4F9B\u989D\u5916\u56DE\u84DD\u548C\u6CD5\u5F3A\uFF1B\u7F81\u7ECA\u6210\u5458\u53EF\u4EE5\u53CC\u91CD\u65BD\u6CD5\uFF0C\u4F46\u5176\u6CD5\u5F3A\u88AB\u4FEE\u6B63"
+  chainLevelDescription:
+  - "3\uFF1A\u6CD5\u5F3A\u4FEE\u6B63\u4E3A\u539F\u6765\u768480%\uFF0C10\u6CD5\u5F3A\uFF0C\u989D\u59162\u56DE\u84DD"
+  - "5\uFF1A\u6CD5\u5F3A\u4FEE\u6B63\u4E3A\u539F\u6765\u768495%\uFF0C20\u6CD5\u5F3A\uFF0C\u989D\u59164\u56DE\u84DD"
+  - "7\uFF1A\u6CD5\u5F3A\u4FEE\u6B63\u4E3A\u539F\u6765\u7684110%\uFF0C40\u6CD5\u5F3A\uFF0C\u989D\u59166\u56DE\u84DD"
+  - "9\uFF1A\u6CD5\u5F3A\u4FEE\u6B63\u4E3A\u539F\u6765\u7684120%\uFF0C75\u6CD5\u5F3A\uFF0C\u989D\u591610\u56DE\u84DD"
+  chain:
+    chainLevelMax: 4
+    chainEnable: 03000000050000000700000009000000
+    chainColorMax: 4
+    chainColorChange: 03000000050000000700000009000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

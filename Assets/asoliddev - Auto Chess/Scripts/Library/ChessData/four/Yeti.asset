@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Yeti
+  m_EditorClassIdentifier: 
+  chessName: "\u96EA\u517D"
+  description: 
+  icon: {fileID: 21300000, guid: 9c92017ba0cd6fe459dc75c6075edb35, type: 3}
+  prefab: {fileID: 8687533809271181728, guid: bf570dce40d2dc44ba0c18697048ea20, type: 3}
+  cost: 4
+  maxHealth: 900
+  physicalAttack: 55
+  magicPower: 55
+  physicalArmor: 40
+  magicResist: 40
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 100
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 1
+  type1: {fileID: 11400000, guid: bd2282cf13fd272439b309f54eb30745, type: 2}
+  type2: {fileID: 11400000, guid: 808000cd6c7454145a1e547f01c7d1f9, type: 2}
+  type3: {fileID: 0}

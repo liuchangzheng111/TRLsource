@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdceee85805aa61419f462c67a899d16, type: 3}
+  m_Name: FrozenShield
+  m_EditorClassIdentifier: 
+  equipmentName: "\u51B0\u51BB\u62A4\u76FE"
+  description: "\u6BCF3\u79D2\u4E3A\u751F\u547D\u503C\u6700\u4F4E\u7684\u4E24\u4E2A\u961F\u53CB\u63D0\u4F9B\u6301\u7EED2\u79D2\u7684400\u62A4\u76FE\uFF0C15%\u51CF\u4F24\uFF0C+30\u53CC\u6297"
+  icon: {fileID: 21300000, guid: 3b6f04050ab63b24cae52f0a54b5ed4e, type: 3}
+  quality: 3
+  isUnique: 1
+  takesSlot: 1
+  healthBonus: 0
+  physicalAttackBonus: 0
+  magicPowerBonus: 0
+  physicalArmorBonus: 30
+  magicResistBonus: 30
+  reductionBonus: 0.15
+  attackSpeedBonus: 0
+  moveSpeedBonus: 0
+  attackRangeBonus: 0
+  criticalChanceBonus: 0
+  criticalMultiplierBonus: 0
+  amplificationMultiplierBonus: 0
+  maxManaBonus: 0
+  startingManaBonus: 0
+  effectScriptName: FrozenShield
+  allowSkillCritical: 0
+  bloodSuckingMultiplierBonus: 0

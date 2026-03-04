@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: JunglePower
+  m_EditorClassIdentifier: 
+  id: 5
+  uiname: "\u81EA\u7136\u4E4B\u529B"
+  description: "\u5BC6\u6797\u7F81\u7ECA\u63D0\u4F9B\u7684\u81EA\u7136\u529B\u91CF"
+  icon: {fileID: 21300000, guid: 2a2ab81c03aa31b43a343ce872cc396b, type: 3}
+  isUnique: 1

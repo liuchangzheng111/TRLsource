@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b19560d3c8ff443a802c8345e0f50b, type: 3}
+  m_Name: Pinky
+  m_EditorClassIdentifier: 
+  chessName: "\u7C89\u53F2\u83B1\u59C6"
+  description: 
+  icon: {fileID: 21300000, guid: 861e24b9bc45f124b8692e92c5660e82, type: 3}
+  prefab: {fileID: 8630654999615776707, guid: 43c0dbeff2d1efe48995fbcc4bb88207, type: 3}
+  cost: 3
+  maxHealth: 800
+  physicalAttack: 70
+  magicPower: 70
+  physicalArmor: 25
+  magicResist: 25
+  reduction: 0
+  attackSpeed: 1
+  moveSpeed: 3
+  attackRange: 3
+  maxMana: 80
+  startingMana: 0
+  criticalChance: 0.25
+  criticalMultiplier: 1.5
+  amplificationMultiplier: 1
+  bloodSuckingMultiplier: 0
+  profession: 7
+  type1: {fileID: 11400000, guid: f905b54487a7b8145a76b4219c4952a0, type: 2}
+  type2: {fileID: 11400000, guid: b94070063404b7b4caee2919dfc3ec7a, type: 2}
+  type3: {fileID: 0}

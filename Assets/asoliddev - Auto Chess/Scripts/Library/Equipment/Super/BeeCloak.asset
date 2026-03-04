@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdceee85805aa61419f462c67a899d16, type: 3}
+  m_Name: BeeCloak
+  m_EditorClassIdentifier: 
+  equipmentName: "\u871C\u8702\u6597\u7BF7"
+  description: "\u53D7\u5230\u4F24\u5BB3\u65F6\uFF0C\u5BF9\u4F24\u5BB3\u6765\u6E90\u8FDB\u884C\u53D7\u5230\u4F24\u5BB3\u503C25%\u7684\u89C6\u4F5C\u9B54\u6CD5\u4F24\u5BB3\u7684\u53CD\u4F24\uFF0C+800\u6700\u5927\u751F\u547D\u503C"
+  icon: {fileID: 21300000, guid: 9bad9e0c4d618224b90332a4414891a1, type: 3}
+  quality: 3
+  isUnique: 1
+  takesSlot: 1
+  healthBonus: 800
+  physicalAttackBonus: 0
+  magicPowerBonus: 0
+  physicalArmorBonus: 0
+  magicResistBonus: 0
+  reductionBonus: 0
+  attackSpeedBonus: 0
+  moveSpeedBonus: 0
+  attackRangeBonus: 0
+  criticalChanceBonus: 0
+  criticalMultiplierBonus: 0
+  amplificationMultiplierBonus: 0
+  maxManaBonus: 0
+  startingManaBonus: 0
+  effectScriptName: BeeCloak
+  allowSkillCritical: 0
+  bloodSuckingMultiplierBonus: 0

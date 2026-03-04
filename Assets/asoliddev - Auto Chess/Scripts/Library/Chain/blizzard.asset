@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af34df7a4ec395a4eb065380f051c642, type: 3}
+  m_Name: blizzard
+  m_EditorClassIdentifier: 
+  displayName: "\u96EA\u539F"
+  icon: {fileID: 21300000, guid: 658de92e5d2e04449a05001f618e73e6, type: 3}
+  description: "\u7F81\u7ECA\u6210\u5458\u6BCF\u91CA\u653E6\u6B21\u6280\u80FD\u540E\uFF0C\u5728\u68CB\u76D8\u4E2D\u5FC3\u751F\u6210\u66B4\u98CE\u96EA\u9020\u6210\u9B54\u6CD5\u4F24\u5BB3\u5E76\u7ED9\u4E88\u5BD2\u51B7\u51CF\u76CA\uFF0C\u8303\u56F4\u534A\u5F84\u4E3Ax\u683C\uFF0C\u4F24\u5BB3\u4E3Ay\uFF1B\u540C\u65F6\u5728\u66B4\u98CE\u96EA\u533A\u57DF\u7684\u7F81\u7ECA\u6210\u5458\u83B7\u5F97\u4F24\u5BB3\u63D0\u5347"
+  chainLevelDescription:
+  - "2\uFF1Ax=1\uFF0Cy=200\uFF0C\u4F24\u5BB3\u63D0\u53475%\uFF0C\u6301\u7EED2\u79D2\uFF0C\u5BD2\u51B7\u51CF\u76CA1"
+  - "5\uFF1Ax=2\uFF0Cy=400\uFF0C\u4F24\u5BB3\u63D0\u534710%\uFF0C\u6301\u7EED3\u79D2\uFF0C\u5BD2\u51B7\u51CF\u76CA1"
+  - "8\uFF1Ax=3\uFF0Cy=600\uFF0C\u4F24\u5BB3\u63D0\u534715%\uFF0C\u6301\u7EED4\u79D2\uFF0C\u5BD2\u51B7\u51CF\u76CA2"
+  - "10\uFF1Ax=5\uFF0Cy=1000\uFF0C\u4F24\u5BB3\u63D0\u534730%\uFF0C\u6301\u7EED5\u79D2\uFF0C\u5BD2\u51B7\u51CF\u76CA3"
+  chain:
+    chainLevelMax: 4
+    chainEnable: 0200000005000000080000000a000000
+    chainColorMax: 4
+    chainColorChange: 0200000005000000080000000a000000
+    effectPrefab: {fileID: 0}
+  isSpecialChain: 0

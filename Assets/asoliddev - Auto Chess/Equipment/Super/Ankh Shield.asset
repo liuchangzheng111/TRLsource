@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f760605492167341afb06622228bdaf, type: 3}
+  m_Name: Ankh Shield
+  m_EditorClassIdentifier: 
+  id: 3
+  uiname: "\u5341\u5B57\u7AE0\u62A4\u76FE"
+  description: "\u514D\u75AB\u6240\u6709\u51CF\u76CA\uFF0C+20\u84DD\u91CF\uFF0C+40\u9632\u5FA1"
+  icon: {fileID: 21300000, guid: 3e2db298ad756a94698e8c16982351b6, type: 3}
